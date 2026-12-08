@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2029-stone-game-ix](https://github.com/Rogerev/daily-coding/tree/master/2029-stone-game-ix) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Rogerev/daily-coding/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Rogerev/daily-coding/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/Rogerev/daily-coding/tree/master/2256-minimum-average-difference) |
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/Rogerev/daily-coding/tree/master/2496-maximum-value-of-a-string-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Rogerev/daily-coding/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Rogerev/daily-coding/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -314,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Rogerev/daily-coding/tree/master/0209-minimum-size-subarray-sum) |
 | [0724-find-pivot-index](https://github.com/Rogerev/daily-coding/tree/master/0724-find-pivot-index) |
+| [2256-minimum-average-difference](https://github.com/Rogerev/daily-coding/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/Rogerev/daily-coding/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Rogerev/daily-coding/tree/master/3904-smallest-stable-index-ii) |
 ## Minimax
